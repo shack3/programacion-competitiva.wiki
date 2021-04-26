@@ -9,9 +9,8 @@ Este repo esta pensado para servir de punto de apoyo en la programacion competit
 
 
 ## Tabla de problemas de Online Judge (https://onlinejudge.org/)
-| Problema | Nombre | Posición | Tiempo | C Code | C++ Code |
+| Problema (UVa) | Nombre | Posición | Tiempo | C Code | C++ Code |
 | --- | --- | --- | --- | --- | --- |
-| [100](https://www.aceptaelreto.com/problem/statement.php?id=100) | Constante de Kaprekar | --- | --- | [➜](https://github.com/shack3/aceptaelreto/blob/main/100.c)| [➜]()|
-|[101](https://www.aceptaelreto.com/problem/statement.php?id=101)| Cuadrados diabólicos y esotéricos | --- | --- | [➜]()|[➜]() |
-|[102](https://www.aceptaelreto.com/problem/statement.php?id=102)| Encriptación de mensajes | --- | --- | [➜]()|[➜]() |
+| [100](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=3&page=show_problem&problem=36) | The 3n + 1 problem | --- | --- | [➜]()| [➜]()|
+
 
